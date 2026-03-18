@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Parkinsans&display=swap');
+
+
+html {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Parkinsans", sans-serif;
+  color: black;
+  background-image: url("https://avatars.mds.yandex.net/i?id=328e2e57d14916644aa7d3d1745cf92ddfe55a46-6976749-images-thumbs&n=13");
+  background-size: cover;
+  height: inherit;
+  overflow: hidden;
+  animation: background-posit 6s linear infinite alternate;
+}
+
+
+h2 {
+  font-weight: 600px;
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.autorization {
+  width: 30%;
+  padding: 50px 30px 44px;
+  background-color: #f0f0f0;
+  text-align: center;
+  border-radius: 1.25rem;
+}
+
+.fill {
+  display: flex;
+  flex-direction: column;
+}
+
+button, 
+input {
+  height: 50px;
+  margin: 0 auto;
+}
+
+input {
+  width: 80%;
+  border: 2px solid #ebebeb;
+  font-size: 15px;
+  padding-left: 10px;
+  padding-right: 10px;
+  margin-bottom: 20px;
+  border-radius: 1.25rem;
+}
+
+button {
+  width: 85%;
+  font-size: 1rem;
+  border: 0;
+  border-radius: 1.25rem;
+  background-color: #5b1098;
+  color: #f9f9f9;
+  padding-left: 16px;
+  padding-right: 16px;
+  margin-top: 20px;
+  line-height: 2px;
+  font-weight: bolder;
+}
+
+button:hover {
+  cursor: pointer;
+  background-color: #981086;
+  transition: all 0.375s
+}
+
+a {
+  text-align: left;
+  margin-left: 35px;
+  text-decoration: none;
+}
+
+input:hover {
+  border: 2px solid #5b1098;
+  transition: all 0.375s
+}
+
+a:hover {
+  color: #981086;
+  transition: all 0.375s
+}
+
+@keyframes background-posit {
+  100% {
+      background-position: 15% 50%;
+  }
+}
